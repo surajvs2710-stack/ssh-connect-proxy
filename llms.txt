@@ -1,0 +1,8 @@
+# SSH Connect Proxy
+> One dependency-free Python file that tunnels SSH through an HTTP CONNECT
+> egress proxy, for use as an SSH ProxyCommand. Target from argv, proxy and
+> any credentials from http_proxy/HTTP_PROXY; nothing hardcoded.
+
+- README.md: usage, requirements, limits, checks
+- connect_proxy.py: the whole implementation (Python 3 stdlib only)
+- docs/ARCHITECTURE.md: CONNECT handshake and relay loop
